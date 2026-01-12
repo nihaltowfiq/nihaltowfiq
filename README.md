@@ -4,7 +4,7 @@
 
 With over 3 years of industry experience as a software engineer, I have a strong passion for problem-solving and a keen curiosity for learning. I am dedicated and persistent, always striving to find effective solutions to complex problems. My goal is to continuously grow through a fulfilling and challenging career in software development.
 
-- 🔭 I’m currently working on e-commerces!
+<!--  - 🔭 I’m currently working on e-commerces!  -->
 - 🌱 I’m currently learning SQL and Micro-Services.
 - 👯 I’m looking to collaborate with other passionate developers.
 - 💬 Ask me about TypeScript, Next.js, React.js, Express.js, MongoDB.
